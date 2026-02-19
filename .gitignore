@@ -1,0 +1,4 @@
+*.tgz
+
+!*.c
+!Makefile
